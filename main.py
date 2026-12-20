@@ -47,10 +47,10 @@ def define_env(env):
     @env.macro
     def populate_quicklist(file,return_columns,filter_column=None,filter_values=[]):
 
-        results = pd_read_csv(f'./data/{file}')
+        results = pd_read_csv(f'./data/{file}', keep_default_na = False)
         if filter_column != None and filter_values:
             results = results.query(f'`{filter_column}` in {filter_values}')
-        results = results.infer_objects().fillna('')
+#        results = results.infer_objects().fillna('')  # removed for fillna to str deprecation 
 
         # Only linkify names if file is adventurers.csv and required fields exist
         if file == 'adventurers.csv' and 'Name' in return_columns and 'Rarity' in results.columns:
@@ -65,7 +65,7 @@ def define_env(env):
         
     @env.macro
     def get_equip_table_quicklist(armor_or_weapon, itemtype):
-        equipcols = range(2,60)
+        equipcols = range(2,80)
         eqdata = pd_read_csv(f'./data/{armor_or_weapon}.csv',
                               usecols=equipcols, 
                               dtype='str',
@@ -87,16 +87,16 @@ def define_env(env):
                               index_col=False)
 
         # trim dataframe to only the type requested
-        eqdata.drop(eqdata[eqdata['Type'] != itemtype].index, inplace=True)
+        eqdata = eqdata.drop(eqdata[eqdata['Type'] != itemtype].index)
 
         # drop any lines from item section without an actual item
-        eqdata.dropna(subset = ['Item Name'], inplace = True)        
+        eqdata = eqdata.dropna(subset = ['Item Name'])        
         
         # blank any empty cells
-        eqdata.fillna('', inplace = True) 
+        eqdata = eqdata.fillna('') 
 
         # drop all but requested type
-        eqdata.drop(eqdata.iloc[:,0:1],axis=1, inplace = True) 
+        eqdata = eqdata.drop(eqdata.iloc[:,0:1],axis=1) 
 
         # name the id column for later use keeping things sorted
         eqdata.index.name = 'itemnumber'
@@ -119,14 +119,14 @@ def define_env(env):
 
         rename_cols = ['TEMP0', 'TEMP5', 'TEMP10', 'TEMP15']
 
-        eqdata.rename(columns=dict(zip(stackedcols, rename_cols)), inplace=True)
+        eqdata = eqdata.rename(columns=dict(zip(stackedcols, rename_cols)))
   
         attribnames = ['TEMP'] + attribnames
         
         eqdata.reset_index(inplace=True)
         eqdata = pd.wide_to_long(eqdata, attribnames, i='itemnumber', j='Enhance Level', suffix=r'\d+')
         itemrows = eqdata.index.get_level_values(1).nunique()
-        eqdata.sort_index(level ='itemnumber', sort_remaining = True, inplace=True)
+        eqdata = eqdata.sort_index(level ='itemnumber', sort_remaining = True)
         eqdata.reset_index(inplace=True)
         eqdata = eqdata[unstackedcols[:2] + attribnames[:1]+['Enhance Level'] + attribnames[1:] + unstackedcols[2:]]
 
@@ -137,13 +137,13 @@ def define_env(env):
         # change title of stacked column
         
         if armor_or_weapon == "weapon":
-           eqdata.rename(columns={'TEMP': 'Rank<br>#Attacks<br>Buy Price<br>Sell Price'}, inplace=True)
+           eqdata = eqdata.rename(columns={'TEMP': 'Rank<br>#Attacks<br>Buy Price<br>Sell Price'})
         else:
-           eqdata.rename(columns={'TEMP': 'Rank<br>ArmorType<br>Buy Price<br>Sell Price'}, inplace=True)
+           eqdata = eqdata.rename(columns={'TEMP': 'Rank<br>ArmorType<br>Buy Price<br>Sell Price'})
 
         # add linebreak to long title columns
-        eqdata.rename(columns={'Compendium Number': 'Compendium<br>Number'}, inplace=True)
-        eqdata.rename(columns={'Enhance Level': 'Enhance<br>Level'}, inplace=True)
+        eqdata = eqdata.rename(columns={'Compendium Number': 'Compendium<br>Number'})
+        eqdata = eqdata.rename(columns={'Enhance Level': 'Enhance<br>Level'})
 
         # insert blank spacer rows
         if itemcount > 1:
@@ -151,10 +151,10 @@ def define_env(env):
                 blank_row = pd.DataFrame({col: None for col in eqdata.columns}, index=[n])
                 eqdata = pd.concat([eqdata.iloc[:n], blank_row, eqdata.iloc[n:]])
                
-            eqdata.reset_index(drop=True, inplace=True)
+            eqdata = eqdata.reset_index(drop=True)
 
         # blank any empty cells
-        eqdata.fillna('', inplace = True) 
+        eqdata = eqdata.fillna('') 
 
         return eqdata
 
@@ -192,9 +192,14 @@ def define_env(env):
         return df
 
     @env.filter
+    def rename_columns(df, new_colnames):
+        df = df.set_axis(new_colnames, axis=1)
+        return df
+
+    @env.filter
     def complete_unique_skills_list(df):
-        allskills = pd_read_csv(f'./data/skills.csv')
-        df = pd.merge(df,allskills[['Name','Type','Restriction']], on="Name", how="left").fillna('')
+        allskills = pd_read_csv(f'./data/skills.csv', keep_default_na = False)
+        df = pd.merge(df,allskills[['Name','Type','Restriction']], on="Name", how="left") # .fillna('')
         df = df[['Level', 'Name', 'Type', 'Restriction']]
         return df
 

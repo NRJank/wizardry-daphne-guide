@@ -1,5 +1,7 @@
 # Bondmate Leveling
 
+The Cursed Wheel allows you to go back in time and reacquire bondmates.  Repeat acquisition increases Bond level and the level of the associated skill for most Bondmates.  
+
 ## Bondmate Levels
 
 The number of times you need to get a bond to reach a particular bond level:
@@ -58,7 +60,7 @@ Using the Cursed Wheel, "Leaping" back to Fresh Start will reset most bondmate l
     16. Enter Abyss to B7F, win all 4 undead waves. Get bond. (Automatically return to town.)  
     17. Repeat Cursed Wheel Leaps.  
 
-??? note "Ghreen Jelly"
+!!! note "Ghreen Jelly"
     In June 2026 the [Ghreen Jelly](./beginning-abyss/bondmates.md#ghreen-jelly) bondmate was changed so that it could be increased up to level 5. This is a Wandering NPC that randomly appears on a currently unknown set of Beginning Abyss floors. After getting his bondmate, you won't see him again until you reset the Abyss with the Cursed Wheel. To add him to this farming cycle, be sure you are carrying around at least one Azure Ore clump so that any time you see him you can feed him one.  We haven't tracked how many gems are needed the to get his bondmate the first time, but on subsequent encounters a single Azure Ore clump has been enough to re-acquire the bond. The Beginning Abyss doesn't have a great Wandering NPC grinding location like Abyss 2 does, but you could try using B5F and the Harken-connected west hallway/rooms as a low combat probability area to check, Return, repeat.
 
 ## Trade Waterways Bondmates
@@ -68,4 +70,10 @@ Work in progress.  [Contributions welcome](../../index.md#contributing).
 Work in progress.  [Contributions welcome](../../index.md#contributing).
 
 ## Deepsnow Hinterlands Bondmates
+Two of the faction 2 request bondmates are farmable without any boss battles or tablet searches, all you need to register is having the first body resurrected successfully. 
+ - Wheel to desired faction to obtain the request (Short Rest in the Cabin)
+ - Return and wheel to pontiff same node
+ - Complete the request by going to bigfoot cave and type "noah" when reversing the stonefolk
+ - This completes the requirement for any active faction 2 request 
+ Note: As this may be a bug
 Work in progress.  [Contributions welcome](../../index.md#contributing).

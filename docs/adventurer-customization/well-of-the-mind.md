@@ -14,39 +14,41 @@ Node layout and Mind Pearl costs are noted on the node map below, with node bord
     The Well can be reset every 24 hours for free. You can reset it sooner than that for 100 green or purple Gems. The skill, spell, proficiency, and class nodes are always in the same location, however, stat, type change, race-slayer, etc., nodes reset randomly. For example, it is possible to have 3 Surety nodes on one reset and just 1 Surety node on the next, and one time you may have Dark, Earth, and Water Types available and the next time it's Air, Fire, and Earth.  
 
 ## Skill Improvement Values
-The table below shows the stat increase per node taken.  For nodes that can be obtained multiple times, repeats may give reduced improvement as noted. 
+The table below shows the stat increase per node taken.  For nodes that can be obtained multiple times, repeats may give reduced improvement as noted. For nodes that change your character (race, element/type) that can be obtained multiple times, only one will apply, usually the last one obtained.
 
 | Stat | 1st | Repeat |
 |:----|:---:|:---:|
-| HP | 4 | 4 |
-| SP | 2 | 2 |
-| MP | 2 | 2 |
-| ATK | 2 | 2 |
-| SUR | 2 | 1 |
-| ACC | 2 | 2 |
-| MAG | 2 | 2 |
-| DIV | 2 | 2 |
-| ASPD | 2 | 1 |
-| DEF | 3 | 3 |
-| MDEF | 3 | 3 |
-| RES | 2 | 2 |
-| EVA  | 2 | 2 |	
-| Detect | 2 | 1 |
-| Disarm Trap  | 2 | 1 |	
-| Evade Trap  | 2 | 1 |	
+| HP | +4 | +4 |
+| SP | +2 | +2 |
+| MP | +2 | +2 |
+| ATK | +2 | +2 |
+| SUR | +2 | +1 |
+| ACC | +2 | +2 |
+| MAG | +2 | +2 |
+| DIV | +2 | +2 |
+| ASPD | +2 | +1 |
+| DEF | +3 | +3 |
+| MDEF | +3 | +3 |
+| RES | +2 | +2 |
+| EVA  | +2 | +2 |	
+| Detect | +2 | +1 |
+| Disarm Trap  | +2 | +1 |	
+| Evade Trap  | +2 | +1 |	
 | | | |
-| Trait Boost       | 2  | ?  |
+| Trait Boost       | +2  | +2  |
 | | | |
-| Status Tolerance (All types) | 30% | 3-5% |   
-| Class Skill/Spell Proficiency (SP/MP reduction) | 10% | |
+| Status Tolerance - All types | 30% | +4-5% |   
+| Class Skill/Spell Proficiency (SP/MP reduction) | -10% | - |
+| Slayer/Resistance - All Types (Dmg given up & dmg taken dwn) | 10% | 10% |
 | | | |
-| 1H Weapon Prof.          |+4ATK, +4ACC | +2ATK, +2ACC |  
-| 2H Weapon Prof.          |+4ATK, +4ACC | +2ATK, +2ACC |  
-| Ninja Weapon Prof.      | +4ATK, +4SUR| - |  
-| Blunt Weapon Prof.       |   |   |  
-| Ranged Weapon Prof.       |   |   |  
-| Staff Weapon Prof.       | +4MAG, +4DIV | +2MAG, +2DIV |  
-| Armor Prof. (All types) | +4DEF, +4MDEF| +2DEF, +2MDEF |  
+| 1H Weapon Proficiency         |+4ATK, +4ACC | +2ATK, +2ACC |  
+| 2H Weapon Proficiency         |+4ATK, +4ACC | +2ATK, +2ACC |  
+| Ninja Weapon Proficiency      | +4ATK, +4SUR| - |  
+| Samurai Weapon Proficiency    | +4ATK, +4MAG| - |  
+| Blunt Weapon Proficiency      | +4ATK, +4ACC | - |
+| Ranged Weapon Proficiency     |+4ATK, +4ACC | +2ATK, +2ACC |  
+| Staff Weapon Proficiency      | +4MAG, +4DIV | +2MAG, +2DIV |  
+| Armor Proficiency - All types | +4DEF, +4MDEF| +2DEF, +2MDEF |  
 
 ## Guiding Lights
 
@@ -55,32 +57,35 @@ The following table gives you details about the Lamps that unlock more of the We
 !!! tip "Inconsistent Mind Pearls from Lamps?"
     Note the number of pearls unlocked by each Lamp listed below is based on inital tests, but has recently been reported as inconsistent between players. It appears the total is fixed but the per-Lamp amount can vary depending on the order in which they are unlocked.  
 
-| Guiding Light | Bonus Mind Pearls<sup>†</sup> | Method to Obtain  |
-|:------------- | :-----: |:---------------------------- |
-| <span style="color: #FF0000">STR 1</span>   |    4   | Abyss 1: Obtained after unlocking the Cursed Wheel |
-| <span style="color: #FF0000">STR 2</span>   |  3     |Abyss 4: Learn the first reversal power during the chase sequence in Route 5   |
-| <span style="color: DarkOrange">VIT 1</span>        |    4    | Abyss 1:  Complete the Beginning Abyss and save the King |
-| <span style="color: DarkOrange">VIT 2</span>        |  1  | Abyss 3:  Activate the Golem before the boss fight in Guarda Fortress Abyss |
-| <span style="color: LimeGreen">PIE</span>          |  4  | Abyss 2:  Beat Melgina for the first time, regardless of missing person request taken |
-| <span style="color: DodgerBlue">IQ 1</span>          |  4   | Abyss 2:  Save the missing person, including speaking to him on deck, prior to killing either Melgina or Octo for the second time. This must now be done on your second or later time defeating either Melgina or Octo. It cannot be obtained on your first attempt anymore |
-| <span style="color: DodgerBlue">IQ 2</span>          |  3   | Abyss 4: Beat the Greater Warped One a second time (requires fixing the cabin) |
-| <span style="color: cyan">SPEED</span>       |  4   | Abyss 2:  3rd District - Iron Gate Street. Complete the inspection on Guane territory (first time on any path) |
-| <span style="color: yellow">DEX 1</span>       | 4 | Abyss 2:  4th District - Boulevard. After solving the drowning water god statue trap, go back to town and something will have changed in the Well of the Mind |
-| <span style="color: yellow">DEX 2</span>       | 1 | Abyss 3:  Get the "Good" Ending in Guarda Fortress Abyss  |
-| <span style="color: #877698">SHADOW</span>      | 1 | Abyss 3:  Complete the 2nd Part of the [Plot of the Sand Shadow Quest](../events/plot-of-the-sand-shadow/plot-of-the-sand-shadow.md#guide-for-2nd-part)  |
-| <span style="color: #990000">HONOR</span>   |    3   | Abyss 4: Complete the 2nd Part of the [Vendetta on the Island of the Wailing Oni Quest](../events/vendetta-on-the-island-of-the-wailing-oni/vendetta-on-the-island-of-the-wailing-oni.md#guide-for-2nd-part) |
-| <span style="color: MediumOrchid">LUCK 1</span>  |   1   | Abyss 1:  Get the perfect ending (+Albano quest) in Beginning Abyss  |
-| <span style="color: MediumOrchid">LUCK 2</span>  |   1   | Abyss 2:  Save [Bonnie and Clyde](../abyss-guides/2-port-town-grand-legion/requests.md#delivering-chamomile-for-the-dead) |
-| <span style="color: MediumOrchid">LUCK 3</span>  |   1   | Abyss 2: Get all three best endings on [Viscount Guane request](../abyss-guides/2-port-town-grand-legion/requests.md#viscount-guane) |
-| <span style="color: MediumOrchid">LUCK 4</span>  |   1   | Abyss 2:  Defeat Octanarus |
-| <span style="color: MediumOrchid">LUCK 5</span>  |   1   | Abyss 2:  Clear all 3 main Port Town requests |
-| <span style="color: MediumOrchid">LUCK 6</span>  |   1   | Abyss 2:  Clear the Monster Soup quest for Pickerel |
-| <span style="color: MediumOrchid">LUCK 7</span>  |   1   | Abyss 3:  [Stop the Mastermind and Save the Duke](../abyss-guides/3-guarda-fortress/important-request-gwo.md#stop-the-mastermind-and-save-the-duke) ending in Guarda Fortress Abyss |
-| <span style="color: MediumOrchid">LUCK 8</span>  |   1   | Abyss 3:  Get the perfect ending for all three [Old District (Slum) Faction](../abyss-guides/3-guarda-fortress/requests.md#old-district-slum-faction-quests) requests|
-| <span style="color: MediumOrchid">LUCK 9</span> |   1   | Abyss 4: Get all three best endings on [Witch Hunt in Elden Hill Village](../abyss-guides/4-isberg/faction-requests.md#witch-hunt-in-elden-hill-village-faction-1-requests) for details |
-| <span style="color: MediumOrchid">LUCK 10</span> |   1   | Abyss 4: Defeat the final version (4th fight) of the GWO |
+| Guiding Light | Bonus Mind Pearls<sup>†</sup> | Abyss | Method to Obtain  | Approx. Unlock Order |
+|:------------- | :-----: | :-----: |:---------------------------- | :-----: |
+| <span style="color: #FF0000">STR 1</span>   |    4   | 1 | Obtained after unlocking the Cursed Wheel | 1 |
+| <span style="color: #FF0000">STR 2</span>   |  3     | 4 | Learn the first reversal power during the chase sequence in Route 5   | 19 |
+| <span style="color: DarkOrange">VIT 1</span>        |    4    |  1 |  Complete the Beginning Abyss and save the King | 2 |
+| <span style="color: DarkOrange">VIT 2</span>        |  1  |  3 |  Activate the Golem before the boss fight in Guarda Fortress Abyss | 13 |
+| <span style="color: LimeGreen">PIE</span>          |  4  |  2 |  Beat Melgina for the first time, regardless of missing person request taken | 6 |
+| <span style="color: DodgerBlue">IQ 1</span>          |  4   |  2 |  Save the missing person, including speaking to him on deck, prior to killing either Melgina or Octo for the second time. This must now be done on your second or later time defeating either Melgina or Octo. It cannot be obtained on your first attempt anymore | 7 |
+| <span style="color: DodgerBlue">IQ 2</span>          |  3   |  4 | Beat the Greater Warped One a second time (requires fixing the cabin) | 20 |
+| <span style="color: cyan">SPEED</span>       |  4   |  2 |  3rd District - Iron Gate Street. Complete the inspection on Guane territory (first time on any path) | 4 |
+| <span style="color: yellow">DEX 1</span>       | 4 |  2 |  4th District - Boulevard. After solving the drowning water god statue trap, go back to town and something will have changed in the Well of the Mind | 5 |
+| <span style="color: yellow">DEX 2</span>       | 1 |  3 |  Get the "Good" Ending in Guarda Fortress Abyss  | 15 |
+| <span style="color: #877698">SHADOW</span>      | 1 |  3 |  Complete the 2nd Part of the [Plot of the Sand Shadow Quest](../events/plot-of-the-sand-shadow/plot-of-the-sand-shadow.md#guide-for-2nd-part)  | 14 |
+| <span style="color: #990000">HONOR</span>   |    3   |  4 | Complete the 2nd Part of the [Vendetta on the Island of the Wailing Oni Quest](../events/vendetta-on-the-island-of-the-wailing-oni/vendetta-on-the-island-of-the-wailing-oni.md#guide-for-2nd-part) | 21 |
+| <span style="color: green">NATURE</span> |   3   |  4 | Complete the Ranger Work Quest | 18 |
+| <span style="color: MediumOrchid">LUCK 1</span>  |   1   |  1 |  Get the perfect ending (+Albano quest) in Beginning Abyss  | 3 |
+| <span style="color: MediumOrchid">LUCK 2</span>  |   1   |  2 |  Save [Bonnie and Clyde](../abyss-guides/2-port-town-grand-legion/requests.md#delivering-chamomile-for-the-dead) | 8 |
+| <span style="color: MediumOrchid">LUCK 3</span>  |   1   |  2 | Get all three best endings on [Viscount Guane request](../abyss-guides/2-port-town-grand-legion/requests.md#viscount-guane) | 9 |
+| <span style="color: MediumOrchid">LUCK 4</span>  |   1   |  2 |  Defeat Octanarus | 10 |
+| <span style="color: MediumOrchid">LUCK 5</span>  |   1   |  2 |  Clear all 3 main Port Town requests | 11 |
+| <span style="color: MediumOrchid">LUCK 6</span>  |   1   |  2 |  Clear the Monster Soup quest for Pickerel | 12 |
+| <span style="color: MediumOrchid">LUCK 7</span>  |   1   |  3 |  [Stop the Mastermind and Save the Duke](../abyss-guides/3-guarda-fortress/important-request-gwo.md#stop-the-mastermind-and-save-the-duke) ending in Guarda Fortress Abyss | 17 |
+| <span style="color: MediumOrchid">LUCK 8</span>  |   1   |  3 |  Get the perfect ending for all three [Old District (Slum) Faction](../abyss-guides/3-guarda-fortress/requests.md#old-district-slum-faction-quests) requests| 16 |
+| <span style="color: MediumOrchid">LUCK 9</span> |   1   |  4 | Get all three best endings on [Witch Hunt in Elden Hill Village](../abyss-guides/4-isberg/faction-requests.md#witch-hunt-in-elden-hill-village-faction-1-requests) for details | 23 |
+| <span style="color: MediumOrchid">LUCK 10</span> |   1   |  4 | Defeat the final version (4th fight) of the GWO | 23 |
 
-<sup>†</sup> <small>You start with 4 Mind Pearls. Obtaining all currently available Lamps will give you a total of 50 Mind Pearls. (updated 4 Apr 2026)</small>  
+
+
+<sup>†</sup> <small>You start with 4 Mind Pearls. Obtaining all currently available Lamps will give you a total of 53 Mind Pearls. (updated 10 DEC 2026)</small>  
 
 ??? warning "Help, I'm Missing Guiding Lights!"
     If you met the requirements to obtain a guiding light but don't have it actually available in the Well for use, try exiting and restarting the game. Some of them seem to need a reboot to show up properly.  
@@ -135,7 +140,7 @@ The following table gives you details about the Lamps that unlock more of the We
 | BWP | Blunt Weapon Proficiency - Increases Attack Power and Accuracy when equipped with a one-handed or two-handed blunt weapon |
 | RWP | Ranged Weapon Proficiency - Increases Attack Power and Accuracy when equipped with a bow |
 | NWP | Ninja Weapon Proficiency - Increases Attack Power and Surety when equipped with a dagger, kunai, or ninjato |
-| SWP | Samurai Weapon Proficiency - Increases X when equipped with a Y |
+| SWP | Samurai Weapon Proficiency - Increases Attack Power and Magic Power when equipped with a katana or odachi |
 | | |
 | CP | Cloth Proficiency - Increases Defense Power and Magic Defense when equipped with cloth |
 | LAP | Light Armor Proficiency - Increases Defense Power and Magic Defense when equipped with light armor |
@@ -156,9 +161,10 @@ The following table gives you details about the Lamps that unlock more of the We
 | POTO | Increases Poison Tolerance |
 | BITO | Increases Bind Tolerance |
 | | |
-| EMBERS | Embers of Resurgence increased by 1 |
-| PARALLEL BREAK | Chance to inflict multiple status afflictions (Sleep, Stun, Fear. Confusion) on 1 enemy row |
-| REVERSAL RESONANCE | Chance to resurrect an additional ally when using right hand of reversal on an ally who died in battle. |
-| DEEP LOOK BACK | Chance that time will feel slower when using the Right hand of reversal to resurrect an ally who died in battle |
+| PARALLEL BREAK | Has a chance of inflicting Sleep/Stun/Confusion/Fear on 1 enemy row. Individually, each effect is applied with lower liklihood than the equivelent level 1 spell/skill. Each status effect is applied individually, however, giving the equivalent of four rolls to disable each enemy in the row. |
 | CHRONOSTASIS | Minor physical attack that always hits 1 enemy. High chance of greatly slowing target's Action Order |
+| | |
+| EMBERS | Embers of Resurgence maximum number increased by 1 for each skill level obtained. |
+| REVERSAL RESONANCE | Chance to resurrect one additional ally when using right hand of reversal on an ally who died in battle. Chance increases with skill level. (Level 1 est.: 30%, Level 2: 50%) |
+| DEEP LOOK BACK | Chance that time will feel slower when using the Right hand of reversal to resurrect an ally who died in battle. Chance and amount of slowdown increases with skill level. (Level 1 est.: 50% chance of 50% slowdown. Level 2: 75% chance of 60% slowdown.) |
 

@@ -49,24 +49,24 @@ Near the dungeon's conclusion, an NPC on a ship will give you a key to unlock th
 
     1. The Round 2 enemy changes by talking to Bonnie and Clyde in the 7th District - Pier.  If you never talked to them, or you perfectly completed their story arc, you will face  a group of not-too-difficult Warped Ones.  Otherwise you will fight some combination of Bonnie and/or Clyde.  Simply defeating whichever enemy you face allows you to move on to Round 3. The Bonnie and Clyde side story is tedious but completely optional:  
         - To change this fight, wheel back to where B&C appear at the Pier (Arena 1 or earlier) and talk to them. Then wheel back to and refight Arena 1 for the dialog change to register for the Abyss 2 fight.  
-        - First time talkign to B&C, you choose one to encourage. You will fight that one in Arena 2 and gain knowledge about why the other died. Complete their story arc requires you to have encouraged each once to gain both pieces of knowledge.  
+        - First time talking to B&C, you choose one to encourage. You will fight that one in Arena 2 and gain knowledge about why the other died. Completing their story arc requires you to have encouraged each one once to gain both pieces of knowledge.  
         - After learning why each one died you can, one at a time, take requests from them to [get Clyde a better sword](./requests.md#pirates-cutlass-delivery) and [get Bonnie some wire for chain mail](./requests.md#steel-wire-delivery) so they (individually) survive. You will then again face each one separately (slightly buffed with better equipment) in the Arena, but you learn that only helping one still allows the other to die.  
-        - After having attempting to save each separately, you can try a new option to [equip both with Arena Survival Gear](./requests.md#battle-item-set-delivery). Then you will  finally face them both in the arena with better gear. **Warning, after winning the fight they attempt the Butch technique of blowing you all up in a damaging explosion. Do not end the fight low on HP or you could die anyway.**  
+        - After having attempted to save each separately, you can try a new option to [equip both with Arena Survival Gear](./requests.md#battle-item-set-delivery). Then you will finally face them both in the arena with better gear. **Warning, after winning the fight they attempt the Butch technique of blowing you all up in a damaging explosion. Do not end the fight low on HP or you could die anyway.**  
         - Last, after learning they both die no matter what you do, you can finally try to [convince them to leave town](./requests.md#delivering-chamomile-for-the-dead). If you succeed, they both live and leave, and you go back to fighting a group of not-too-difficult Warped Ones.  
         - After returning to town you will learn of their fate and gain both an Achievement and a Luck Lamp for the Well of the Mind.  
     2. After completing any version of the Round 2 fight, when asking about Round 3 the missing person you are looking for is blown up in a fight with Butch.  
     3. To keep him from getting blown up (and yourself from being murdered later) follow the steps below:
 
         #### "Saving the Missing Person and Not Being Murdered"  
-        A dead missing person results in a dead you even after defeating the GWO. (Your actual request WAS to retrieve him, after all.) You have two options to keep the missing person, and yourself, alive.  After winning your second arena battle and watching the missing person get blown up, either:  
+        A dead missing person results in a dead you even after defeating the GWO. (Your actual request WAS to retrieve him, after all.) You have two options to keep the missing person, and yourself, alive:  
         
         1. Disable Butch's explosives:  
             1. Use the Cursed Wheel to go back in time to before fighting the second battle.  
-            2. Find Butch and complete the [Obtaining KnightQuil request](./requests.md#obtaining-knightquil).  
+            2. Find Butch near thr Arena and complete the [Obtaining KnightQuil request](./requests.md#obtaining-knightquil).  
             3. After completing the request, beat up your second arena battle opponent again and re-watch the scene. Your missing person lives this time!   ("Defeated Butch" appears as an Arena 3 Cursed Wheel option.)  
-        2. Flood the Arena (Unconfirmed: you may need to have played through strategizing for the Arena 4 fight first.)  
+        2. Flood the Arena (Unconfirmed: you may need to have played through strategizing for the Arena 4 fight first to learn how to flood the arena.)  
             1. Use the Cursed Wheel to go back in time to before the second battle.  
-            2. Immediately after your Arena Round 2 fight, before talking to the goblin to ask about Round 3, head straight down to Lower Deck 1 where the guard is waiting in front of the switch. Either fight the guard or give him a food voucher. Flip the switch so that the arena floods for the next fight.  
+            2. Immediately after your Arena Round 2 fight, before talking to the goblin to ask about Round 3, head straight down to Lower Deck 1 where the guard is standing in front of the switch. Either fight the guard or give him a food voucher. Flip the switch so that the arena floods for the next fight.  
             3. Go back upstairs and talk to the arena goblin. Re-watch the scene. This time the arena floods and the fight ends in a draw. Your missing person lives this time! ("Ended in a Draw" appears as an Arena 3 Cursed Wheel option.)  
 
         If the missing person is alive, don't forget to go talk to him. 
@@ -74,10 +74,11 @@ Near the dungeon's conclusion, an NPC on a ship will give you a key to unlock th
     ### Arena Round 3
 
     1. You may die depending on who it is. Shagtis is a scripted death, whereas Vernant is extremely difficult but killable (not recommended at this point). Pickerel is relatively straightforward. Go in with the main character only if you're sure you're going to lose.  
-2. To strategize for victory:  
-    - If Vernant or Shagtis: talk to Pickerel and complete [Temple Food Assistance Request](./requests.md#temple-food-assistance) for Pickerel's help in winning the fight.  
-    - If you want to avoid killing Pickerel, you have to complete a rather long [Monster Bird Soup Request](./requests.md#monster-bird-soup) that involves a relatively difficult boss fight (probably harder than the GWO of this abyss), after which he will agree to end the fight after five rounds.   
-    - If you want to avoid killing Vernant on the Admiral route, you must first complete tbe  [Monster Bird Soup Request](./requests.md#monster-bird-soup) mentioned above on the Pontiff Route. Then you can [Prevent Vernant from Entering the Arena](./requests.md#prevent-vernant-from-entering-the-arena).  
+    
+    2. To strategize for victory:  
+        - If Vernant or Shagtis: talk to Pickerel and complete [Temple Food Assistance Request](./requests.md#temple-food-assistance) for Pickerel's help in winning the fight.  
+        - If you want to avoid killing Pickerel, you have to complete a rather long [Monster Bird Soup Request](./requests.md#monster-bird-soup) that involves a relatively difficult boss fight (probably harder than the GWO of this abyss), after which he will agree to end the fight after five rounds.   
+        - If you want to avoid killing Vernant on the Admiral route, you must first complete tbe  [Monster Bird Soup Request](./requests.md#monster-bird-soup) mentioned above on the Pontiff Route. Then you can [Prevent Vernant from Entering the Arena](./requests.md#prevent-vernant-from-entering-the-arena).  
     3. Win the fight one way or another and continue.
 
     ### Arena Round 4
@@ -116,12 +117,16 @@ Some reward choices will result in gaining an item or access to a new area after
     - Reward:  Treasurey chest key - unlocks trapdoor on Ship's deck.
  
 -  Battle with the Greater Warped One
-    - Reward:
-        - Melgina’s Choker (if you gave Melgina the sandwich)
-        - Octonarus' necklace (if you gave Melgina the knife)
+    - Reward: Melgina’s Choker (if you gave Melgina the sandwich)
     - Which side to reverse: Right
 
 #### 2nd Victory Rewards
+
+-  Battle with the Greater Warped One (after learning of Octonarus)
+    - Reward:
+        - Melgina’s Choker (if you gave Melgina the sandwich and called her name)
+        - Octonarus' necklace (if you gave Melgina the knife or if you gave her the sandwich and called his name)
+    - Which side to reverse: Right
 
 - Melgina’s liberation
     - Reward: Melgina Bondmate
@@ -135,12 +140,12 @@ Some reward choices will result in gaining an item or access to a new area after
 
 - Octonarus‘s Secret Room
     - Reward: Access Forgotten Pirate Harbor (via the underwater grate in the underwater section of the pier area, only accessible directly after the battle)
-    - Prerequisite: Gave Titanium knife to Melgina
+    - Prerequisite: Gave titanium knife to Melgina
     - Which side to reverse: Left, then go to grate before returning to town.
 
 ## Epilogue
 
-After you beat Melgina, watch the scenes. 
+After you beat Melgina, watch the scenes, then be sure to talk to the Missing Person before leaving the pier, he gives you a key item for unlocking the true ending.  
 
 Congratulations \- you lived, completed your request, and more importantly, received the lexicon that allows you to read the 7 mermaid statues you encountered\!
 

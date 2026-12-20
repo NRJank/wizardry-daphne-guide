@@ -41,22 +41,53 @@
 
 {% block AltInheritFreetext %}
 {% endblock AltInheritFreetext %}
-     
+
+{% block AltInheritFreetext2 %}
+
+        <div class = "nosort-table nofilter-table" markdown>
+
+        HP Recovery Amount:  
+        
+        | Level | Lanavaille |  Inherited | 
+        |:-----:|:----------:|:----------:|
+        |     1 |         35 |         19 |
+        |     2 |         51 |         22 |
+        |     3 |         70 |         26 |
+        |     4 |         85 |         29 |
+        |     5 |        108 |         34 |
+        |     6 |        123 |         38 |
+        |     7 |        150 |         -- |
+
+        </div>
+{% endblock AltInheritFreetext2 %}
+
 {% block PotentialInheritFreetext %}
 {% endblock PotentialInheritFreetext %}
 
 {% block UniqueSkillFreetext %}
-        !!! note "This damage increase is approximately 10%."
+        !!! note "The damage increase to enemies is approximately 10%."
 {% endblock UniqueSkillFreetext %}
 
 {% block AltUniqueSkillFreetext %}
+        !!! note "The damage increase to enemies is approximately 10%.  The increase in Action Speed is 2 points each for equipping a one-handed sword and light armor (body only), for a total potential increase of 4 ASPD."
 {% endblock AltUniqueSkillFreetext %}
+
+{% block AltUniqueSkillFreetext2 %}
+        !!! note "The damage increase to enemies is approximately 10%."
+
+    === "Secret Treatment: Water Temperament (Clearwater Bride)"
+        {{ get_skill_description("Secret Treatment: Water Temperament") }}
+        
+{% endblock AltUniqueSkillFreetext2 %}
 
 {% block DisciplineFreetext %}
 {% endblock DisciplineFreetext %}
 
 {% block AltDisciplineFreetext %}
 {% endblock AltDisciplineFreetext %}
+
+{% block AltDisciplineFreetext2 %}
+{% endblock AltDisciplineFreetext2 %}
 
 {% block ReviewsAndAnalysis %}
 

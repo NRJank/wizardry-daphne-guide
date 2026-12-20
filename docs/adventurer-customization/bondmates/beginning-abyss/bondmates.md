@@ -37,12 +37,12 @@
 ??? info "Skill"
     ![](img/mudd-skill.jpg)
 
-- Find his corpse in order to gain the **Rookie Adventurer's Demise** knowledge. In order for his corpse to appear, the player needs to talk to Mudd on B1F, then on B2F his corpse will be in the Spinner Woman room.
+- Initially just named "Rookie Adventurer", meet and talk to him on B1F and then find his corpse on B2F in order to gain the **Rookie Adventurer's Demise** knowledge. His corpse will be in the Spinner Woman room.
 
 ??? map "Mudd Corpse Location"
     ![](img/mudd-corpse-location.jpg)
 
-1. After having found Mudd's corpse, talk to him again on B1F and tell him to leave the dungeon.
+1. After having found Mudd's corpse, talk to him again on B1F and tell him to leave the dungeon. (He won't listen. They never listen.)
 
 ??? map "B1F location"
     ![](img/image_14.jpg)
@@ -280,9 +280,14 @@
     ![](img/jelly-skill.jpg)
 
 - Can be randomly found in the Beginning Abyss (does not show on the map).
-- Feed it translucent stones or azure ore. The higher the value of ore given, the faster it will become a bondmate.
+- Feed it translucent stones, azure ore, or azure ore clumps.
+- The higher the value of ore given, the faster it will become a bondmate.  Totals required:
+    - Translucent Stones: 6
+    - Azure Ore: 3
+    - Azure Ore Clumps: 2  
 
-!!! note "Ghreen Jelly was previously limited to level 1. As of June 2026 he can now reach level 5."
+!!! note "Now a Level 5 Capable Bondmate"
+    Ghreen Jelly was previously limited to level 1. As of June 2026 he can now reach level 5.  He will reappear on Abyss resets to Awakening or Fresh Start, but it's not clear what the actual trigger point is and if a later point will also work.  
 
 ??? info "Appearance"
     ![](img/image_69.jpg)

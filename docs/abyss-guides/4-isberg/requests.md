@@ -178,10 +178,11 @@
         - [Recovery of Salted Pork](./requests.md#recovery-of-salted-pork) 
         - [Find my Sister Lisa](./requests.md#find-my-sister-lisa) 
     - Request Failure
-        - Pre-requisites requests not completed. 
+        - Pre-requisite requests not completed. 
         - Did not receive the Dried Fish Fragment from the little girl at the Guild. 
         - Exiting to the world map and returning.
         - Using all of your flames ("Rise again") and being forced to "Accept death". 
+        - See the Walkthrough for additional failure conditions.
     - Reset Request
         - Cursed Wheel to Blizzard Blocking the Path, which will keep the pre-requisite requests flagged as completed.
 
@@ -190,10 +191,19 @@
     === "Walkthrough"
 
         - Accept the request. If both prerequisite requests are completed, then the little girl will give you the Dried Fish Fragment. 
-        - Head to Route 4. The kitty is only located in one of the 3 non-removable blizzard zones. For extra fun the Nullshadow will always appear behind you after entering a blizzard zone and stalk you throughout the search. Running away more than twice results in request failure. 
-        - Finding the kitty is basically a game of hot-and-cold. It will make audible sounds as you explore with pop-up flavor text depending on your distance from its location. See Meow-chanics ₍^. .^₎.  The kitty will always be on the ground in the brush. Its location is randomized, but it tends to appear close to the swirling blizzards. 
-        - Find the kitty once in each of the 3 blizzard zones. The first two times it will run away. On the third attempt you will be prompted to use the Dried Fish Fragment as bait and the request will be completed.
-        - The kitty is now permanently located at the Guild. It can also see Lulu!
+        - Head to Route 4. The kitty is only located in one of the 3 non-removable blizzard zones. The Nullshadow will always appear behind you after entering a blizzard zone and stalk you throughout the search. Be warned that if you attempt to exit the blizzard zone or try to despawn it by moving to a non-blizzard tile, it will teleport directly in front of or on top of you. 
+        - Mechanics
+            - Finding the kitty is a game of hot-and-cold. It will make audible sounds as you explore with pop-up flavor text depending on your distance from its location. See Meow-chanics ₍^. .^₎.  The kitty will always be on the ground in the brush. Its location is randomized, but it tends to appear close to the swirling blizzards. 
+            - Find the kitty once in each of the 3 blizzard zones. The first two times it will run away. On the third attempt you will be prompted to use the Dried Fish Fragment as bait and the request will be completed.
+        - Recommended Approach
+            - Begin the request with 3 flames. This is required. 
+            - Let the nullshadow catch you in each area and die. When you revive it will despawn and you can search in peace. 
+            - Alternative: Flee -once- in the 1st or 2nd area (but not the 3rd!) and then die in the other 2 areas. This saves you 1 flame.
+        - Failure Conditions
+            - If you run away twice in the 1st and 2nd areas, the kitty will not appear in the 3rd area. 
+            - If you run away in the 3rd area, even if you found it in the first 2 areas, the request will automatically fail. 
+        - The kitty is now permanently located at the Guild. It can also see Lulu! 
+        - Unfortunately, the kitty will leave again if you ever CW outside of A4 or a node before Blizzard Blocking the Path. 
     
             ??? warning "Rewards"
         
@@ -555,8 +565,10 @@ This request requires you to save all the children successfully after A4 is comp
 
         - Head to Route 9 shack and talk to Nero. Agree to help rebuild Rockhome.
         - Head to Route 3 and listen to the conversation on selecting a new Mayor. Agree to help clear route 6.
+            - Before leaving for Route 6, talk to the Timid Mayor Candidate. He disappears.
         - Head to Route 6. Walking away from the Harken will spawn many groups of mobs. You need to clear all of them. Lulunarde will tell you when you are making progress and when you are completed with the area. All the mobs that need to be killed are visible on the minimap, and normal mobs will not spawn in the area. After clearing the group around the Harken and top right of the map, you'll need to head to the top left of the map. There will be more groups that need to be killed. All these fights must also be done in one go, otherwise this part of the request fails. Lulunarde will tell you when all the groups are killed.
-        - Head back to Route 3 and talk to the Timid Mayor Candidate. He will head to Route 9 to look around. Head to Route 9 via the Route 7 Harken. Walk to the bottom left of the map. This will spawn more groups of enemies. Before fighting them, head into the shack to talk to the Timid Mayor Candidate. He may be on the same exact tile as the Dutz bounty target. After talking to him and he disappears, clear out the groups of mobs around this area. These mobs will be much more difficult than the ones on Route 6, but there are fewer that need to be killed. Lulunarde will let you know when you are done.
+        - At this point, if you need to camp or return to an Inn, feel free.
+        - Harken to Route 7 and enter Route 9. Walk to the bottom left of the map. This will spawn more groups of enemies. Talk to the Timid Mayor Candidate in the shack and clear out the groups of mobs around this area. These mobs will be much more difficult than the ones on Route 6, but there are fewer that need to be killed. Lulunarde will let you know when you are done.
         - Head back to Route 3 and talk to Nero to let them know that all the monsters have been cleared. Once again talk to Nero, who asks you to find an outsider to bring to Rockhome. Talk to the Timid Mayor Candidate who will give you are recommendation to go to the Port Town Grand Legion to find a candidate, as they may have fishing skills. Head to Port Town and enter Lower Deck 2 and talk to the NPC at (x:1, Y:17). Recruit him to go to Rockhome
         - Head back to Route 3 in Isberg and talk to Nero. Talk to him again and select the Timid Mayor Candidate.
 

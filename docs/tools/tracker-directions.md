@@ -1,20 +1,18 @@
-!!! warning "Work In Progress"
-    - Ctrl + F5 to refresh the page for new updates.
-
-## Overview 
+## Respawning Items Overview 
 
 ### Basics
 
 === "What is it?" 
 
-    - Each Abyss has a small number of map chests and Guild request rewards that can respawn after a certain amount of real-world time has passed. The game uses a hidden cooldown timer. When it reaches zero ("cd = 0") the item will respawn and can be collected again.
-    - The cooldown timer starts when a map chest is opened or a Guild request is submitted. The game does -not- use a universal cooldown timer that resets items on the first of the month or on a specific day of the week. 
+    - Each Abyss has a small number of map chests & item and Guild request rewards that can respawn after a certain amount of real-world time has passed. The game uses a hidden individual cooldown timer for each item. When it reaches zero ("cd = 0") the item can respawn and be collected again.
+    - The cooldown timer starts when a map chest is opened, item is obtained, or a Guild request is submitted. For most things the game does -not- use a universal cooldown timer that resets items on the first of the month or on a specific day of the week. 
     
 === "Respawn Intervals" 
 
     - Most items respawn monthly [30 days]. They have a chance to appear starting at Day 21 with an increasing % chance on each subsequent day up to Day 30 (100%).
     - Weekly items generally respawn after [7 Days], but in some rare cases can take up to 9 days. 
     - We recommend picking a day each month to collect your targeted items. The alternative is to check on a daily basis after Day 21, but it can become time-intensive.
+    - There are reports that game updates sometimes trigger respawns sooner than expected (essentially set "cd = 0"). This seems to happen randomly and isn't something to rely upon, but you're always welcome to check.
 
 === "Abbreviations" 
 
@@ -38,9 +36,10 @@
 !!! warning "Read Me"
 
     === "Basics"
-        - The game does not consistently respawn items on its own after the cd = 0. To make them appear you need to do a "forced respawn". 
-        - The "Fresh Start" CW node serves as a univeral reset button. It can respawn map chests, fix broken flags, or resolve minor bugs. 
-        - Be forewarned that if you CW outside of your current Abyss, then all of your maps will be reset and may re-roll a different floor variation.
+        - The game does not respawn items on its own after the cd = 0. To make them appear you need to do a "forced respawn". 
+        - The general process for this is to use the Cursed Wheel (CW) to Leap back to a node before the map level / request (reset the flags) then CW Leap forward again to a point when the item/request in available.  
+        - As the first "post-Awakening" point in the game, the Abyss 1 "Fresh Start" CW node serves as a univeral reset button. It can respawn all map chests/requsets for all Abysses in the game, fix broken flags, or sometimes resolve minor bugs related to request/event progress. 
+        - Warning: if you CW to a point before you arrived at your Abyss, then all of that Abyss's maps will be reset and may re-roll a different floor variation. (In Abyss 1, the reset node is "Awakening". "Fresh Start" will not reset Abyss 1 maps).
     
     === "Troubleshooting"
     
@@ -55,7 +54,8 @@
     
     === "Issues with A2"
         - Respawning items in A2 has been a long-running problem in the community and it is due to how the event flags are programmed. 
-        - Items will only appear on a timeline where Melgina is the GWO. The event flags used to turn "on" Octoranus likely disable or break the cd timers. 
+        - Many items will only appear on a timeline where Melgina is the GWO. The event flags used to turn "on" Octoranus likely disable or break the cd timers. 
+        - Unlike other Abysses, most requests are only available while at a timeline spot within that abyss. Jumping to a point beyond A2, most requests stop being available.
         - A2 has its own sub-section as it requires additional steps. 
        
 ## Respawning Guides
@@ -71,10 +71,11 @@
         - Go to the appropriate Abyss and collect your items.
 
     === "Technical Notes" 
-        - The steps work for A1 and A3-4. 
-        - A1, Floor 7 Platforms 
+        - As mentioned above, these steps work for A1 and A3-4, but not A2. 
+        - A1, Floor 7 Platforms (from floor 8 rubble) already filled in:
             - CW twice on "King's Arrival" or the final node of your most recently cleared Abyss. 
-            - You can also Harken to Floor 8 and reverse the two closest stones.  
+            - Should reset the events with right-hand related changes complete.  (Rubble in A1, Water statues in A2, etc.)
+            - You can also manually Harken to Floor 8 and reverse the two closest stones.  
         - Catacombs 
             - The Catacombs bugged appears to be fixed and the chests in the locked room should now show on the mini-map when you enter. 
 
@@ -183,7 +184,7 @@
 
 ??? note "Cooldown Formula" 
 
-    - We do not know the exact cd formula that Drecom uses. However, we do have 10 months of data that allows us to make some approximations. 
+    - We do not know the exact cd formula that Drecom uses. However, we do have 2 years of data that allows us to make some approximations. 
     - Minimum Number of Days
         - Items can respawn as early as 21 Days. No item in the dataset has ever spawned before that point.
         - 21 Days functions as a fixed value in the formula.
@@ -207,15 +208,15 @@
     === "Bone Picker" 
         - Every 7 Days. 
         - Sells 1x Bone and 1x Tallow. You have to encounter him twice per week for both items.  
-        - Costs Gold to purchase. Price increases based on Abyss progression. 
-        - Can appear on any floor in an Abyss. Will never appear in side dungeon. 
-        - Spamming the A2 Pier (Floor 7) is a fast way to get him to appear.  
+        - Costs Gold to purchase.
+        - Can appear on any floor in an Abyss. Will never appear in side dungeons. 
+        - Spamming the A2 Pier (Floor 7) is a fast way to get him to appear since there are no combats.  
         - Operates on a similar cd timer as the Ancient Mausoleum Tallow whose cd timer is visible.
 
     === "Enemy Chest Bone" 
         - Every 7 days. 
         - Can come from -any- enemy chest drop, including super bosses. 
-        - It it appears it can overwrite unique gear drops. This may have been recently patched. Under investigation. 
+        - It appears it can overwrite unique gear drops. This may have been recently patched. Under investigation. 
 
 ### Contact
 

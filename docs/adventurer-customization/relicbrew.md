@@ -248,7 +248,7 @@ The Slagpiece Exchange lists 12 relics for sale in exchange for slag that is res
     
         - Maximum Fortitude is instantly reduced at Stage 2 (50 Fortitude) and Stage 3 (0 Fortitude). There does not appear to be any other negative side effects outside of combat.
         - The success rate of enemy debuffs and status ailments increases significantly when Fortitude is below 51 and 20.
-        - The MC has a hidden Fortitude value. The current, but not maximum, Fortitude can be viewed by your friends in the Tavern under Friendships.
+        - The MC has a hidden Fortitude value. ~~The current, but not maximum, Fortitude can be viewed by your friends in the Tavern under Friendships.~~ This value is no longer viewable in the tavern as of version 2.0.0
         - Recommendations:
             - Remove Relic Powers first before equipping new ones to avoid Fortitude penalties if planning to return to combat.
             - Use Anonymous units to consume less desirable relicbrews to register the Relic Power effects in the Drink Relicbrews menu.  
@@ -367,7 +367,7 @@ Relic Powers can be leveled like other passive skills. Instead of using inherits
 | Beheading Rabbit's Sharp Claws             | Surety Up, Divine Down               | Good        | Vorpal Bunny           | Beheading Rabbit's Bloodwood            | 4053              |
 | Hexdoll's Fleeing Step                     | ASPD Up, HP Down                     | Good        | Cursed Sack Doll       | Hexdoll Gleamblight                     | 4054              |
 | Restless Currency's Tentacles              | Disarm Trap Up, Dark Res Down        | Neutral     | Creeping Coin          | Restless Currency Gleamblight           | 4055              |
-| Merfolk's Scaleskin                        | Water Res Up, Divine Power Down      | Good        | Sahuagin               | Merfolk Spiritcoral                     | 4056              |
+| Merfolk's Scaleskin                        | Water Res Up, Divine Down            | Good        | Sahuagin               | Merfolk Spiritcoral                     | 4056              |
 | Merfolk Bowman's Energy Flow               | SP Up, Res Down                      | Good        | Sahuagin Archer        | Merfolk Bowman Bloodwood                | 4057              |
 | Merfolk Spellcaster's Spirit Flow          | Magic Up, Res Down                   | Neutral     | Sahuagin Mage          | Merfolk Spellcaster Cursefruit          | 4058              |
 | Reptilian's Pupils                         | Acc Up, Air Res Down                 | Good        | Lizardman              | Reptilian Bloodwood                     | 4059              |

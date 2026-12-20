@@ -1,8 +1,11 @@
 # Collect on a Broken Pact
 
+!!! note "New Adventurer Style Switching"
+    After completing the Personal Request, the Ally will get a new style. You can freely toggle between new and old styles by going to the Training Room and triple-clicking on their portrait.
+
 ## Request Requirements
 
-* Gerulf must be on the party
+* Gerulf must be in the party
 * Certain Trust Level must be achieved with Gerulf
 
 Once the requirements are met, the request will be available at the
