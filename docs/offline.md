@@ -6,5 +6,5 @@
 <br>
 Savor the Risk<br>
 
-![](/img/luludisdain.jpg)
+![](./img/luludisdain.jpg)
 </center
